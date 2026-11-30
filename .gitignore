@@ -1,0 +1,16 @@
+# Secrets: never upload these
+.env
+*.env
+.env.*
+access.json
+
+# Claude Code local files
+.claude/
+*.jsonl
+
+# Windows clutter
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
